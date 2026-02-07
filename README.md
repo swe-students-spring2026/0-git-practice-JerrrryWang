@@ -6,3 +6,6 @@ This article is noteworthy because it contends that the most difficult aspect of
 
 It also redefines "good" as not understanding everything, but communicating properly, asking better questions, and fixing problems without making them worse. The honesty about burnout, inconsistent coaching, and imposter syndrome makes it feel more like real engineering than the typical "just learn the basics" story.
 
+## Comment from Jerry Wang
+I like how this article highlights the human side of software engineering. It’s a good reminder that real growth comes from communication, problem-solving, and staying calm under pressure — not just writing code.
+
